@@ -1,4 +1,4 @@
-Welcome to the dataScience wiki! The following is list of data science methods that I have written code for in R or Python.
+Welcome to the dataScience wiki! The following is list of 81 data science methods with code written in either R or Python
 
 
 === Regression ===
@@ -181,4 +181,21 @@ Spiking Neural Networks
 Learning Vector Quantizations (LVQ)
 
 
+=== Others ===
+
+Support Vector Machines (SVM)
+
+Evolutionary Algorithm
+
+Inductive Logic Programming (ILP)
+
+Reinforcement Learning 
+
+ANOVA
+
+Information Fuzzy Network (IFN)
+
+Page Rank
+
+Conditional Random Fields
 
