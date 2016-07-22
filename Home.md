@@ -3,9 +3,9 @@ Welcome to the dataScience wiki! The following is list of 81 data science method
 
 === Regression ===
 
-Ordinary Least Squares Regression (OLSR)
-
 Linear Regression
+
+-Ordinary Least Squares Regression (OLSR)
 
 -Qualitative 
 
