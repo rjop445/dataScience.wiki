@@ -6,8 +6,11 @@ Welcome to the dataScience wiki! The following is list of 81 data science method
 Ordinary Least Squares Regression (OLSR)
 
 Linear Regression
+
 -Qualitative 
+
 -Multiple Linear Regression
+
 -Non-linear Transformations of the Predictors
 
 Logistic Regression
